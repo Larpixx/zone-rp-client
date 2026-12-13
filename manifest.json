@@ -1,0 +1,60 @@
+{
+  "mcVersion": "1.21.1",
+  "files": [
+    {
+      "path": "config/fml.toml",
+      "hash": "8ba2510b804c1d4b0f1a71139731997b3b063ee7e5c4cb21dbc9c29222cbbe3b",
+      "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/config/fml.toml"
+    },
+    {
+      "path": "config/neoforge-client.toml",
+      "hash": "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0",
+      "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/config/neoforge-client.toml"
+    },
+    {
+      "path": "config/neoforge-common.toml",
+      "hash": "8575eb5db529376141370dc9cf80bc762c4c70c22f538d3c89254b592e329f73",
+      "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/config/neoforge-common.toml"
+    },
+    {
+      "path": "config/neoforge-server.toml",
+      "hash": "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f",
+      "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/config/neoforge-server.toml"
+    },
+    {
+      "path": "config/tacz-client.toml",
+      "hash": "95f4b4e43349699d4af80303b902daf6197d9a9f3a120f58e826f00ffa818dea",
+      "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/config/tacz-client.toml"
+    },
+    {
+      "path": "config/tacz-common.toml",
+      "hash": "eaa145c521e5cede1d746c93e43d86c98f73d38deb038e6cd7ca975bc0782bb2",
+      "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/config/tacz-common.toml"
+    },
+    {
+      "path": "config/tacz-pre.toml",
+      "hash": "b127fc761c8e000a8f1aceaa19d28c644e64ed00137bdcd2d48a372540cc7bdc",
+      "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/config/tacz-pre.toml"
+    },
+    {
+      "path": "config/tacz-server.toml",
+      "hash": "e5492f87645292181b422af6b453d6f91a813cfc7d6a6b11ecfb9c2d034d65f8",
+      "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/config/tacz-server.toml"
+    },
+    {
+      "path": "eoforge-installer.jar/neoforge-21.1.268-installer.jar",
+      "hash": "6e9da1f350ab34b303ebdec2d446389bd176632d84b61f7ba52eb5a80086c8ff",
+      "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/eoforge-installer.jar/neoforge-21.1.268-installer.jar"
+    },
+    {
+      "path": "mods/semji_wheels-1.0.3-neoforge-1.21.1.jar",
+      "hash": "cec489a595343587fe7b1161064bd03cfcc22b018bf14c82aa7b645ab0532ce8",
+      "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/mods/semji_wheels-1.0.3-neoforge-1.21.1.jar"
+    },
+    {
+      "path": "mods/tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar",
+      "hash": "fa3a09f15265a4065a566960a8deab315f6c601a5f9a542840b362d455dd5470",
+      "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/mods/tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar"
+    }
+  ]
+}
