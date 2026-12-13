@@ -50,11 +50,6 @@
       "path": "mods/semji_wheels-1.0.3-neoforge-1.21.1.jar",
       "hash": "cec489a595343587fe7b1161064bd03cfcc22b018bf14c82aa7b645ab0532ce8",
       "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/mods/semji_wheels-1.0.3-neoforge-1.21.1.jar"
-    },
-    {
-      "path": "mods/tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar",
-      "hash": "fa3a09f15265a4065a566960a8deab315f6c601a5f9a542840b362d455dd5470",
-      "url": "https://raw.githubusercontent.com/Larpixx/zone-rp-client/main/client/mods/tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar"
     }
   ]
 }
